@@ -1,0 +1,23 @@
+# Raw GDC data and local datasets
+GDCdata/
+data/
+MANIFEST.txt
+*.rds
+
+# Debug-mode outputs (200-sample subset)
+*_DEBUG.*
+
+# Large table (13 MB), rebuilt by scripts/12_subtype_effects.r
+results/summaries/res_by_subtype_*.csv
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio project user-specific files
+.Rproj.user/
+
+# OS files
+.DS_Store
+Thumbs.db
